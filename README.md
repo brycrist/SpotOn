@@ -91,12 +91,12 @@ launchctl bootout gui/$(id -u)/local.spoton
 rm ~/Library/LaunchAgents/local.spoton.plist ~/.local/bin/SpotOn
 ```
 
-Delete `~/spoton` if you do not need the source.
+Delete `~/SpotOn` if you do not need the source.
 
 ## Change the code
 
 1. Run the `bootout` command.
-2. Edit `~/spoton/SpotOn.swift`.
+2. Edit `~/SpotOn/SpotOn.swift`.
 3. Run the build command in "Install", step 1.
 4. Run the `bootstrap` command.
 
